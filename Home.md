@@ -8,5 +8,6 @@ https://drive.google.com/open?id=0B8aX29okE03Wc3BDYTRZRkxKUGc
 
 ### Ejercicios de programación
 * Ejercicios de la Universidad Tecnica Federico Santa Maria
-Simples, pero complejos (vaya oximoron, ¿donde esta mi novel de literatura?).
+Simples, pero complejos (vaya oximoron, ¿donde esta mi novel de literatura?)
+
 http://progra.usm.cl/apunte/ejercicios/
