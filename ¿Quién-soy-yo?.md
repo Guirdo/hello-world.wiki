@@ -1,4 +1,4 @@
-#¡Hola mundo!
+# ¡Hola mundo!
 
 Mi nombre es Aldo Méndez. Soy estudiante de ingeniería en sistemas computacionales en el Instituto Tecnológico Nacional de México, ITCH. 
 
