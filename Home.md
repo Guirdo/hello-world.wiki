@@ -10,3 +10,8 @@ https://drive.google.com/open?id=0B8aX29okE03Wc3BDYTRZRkxKUGc
 * Ejercicios de la Universidad Técnica Federico Santa María. <br>
 _Simples, pero complejos_, vaya oxímoron, ¿dónde está mi premio nobel de literatura?<br>
 http://progra.usm.cl/apunte/ejercicios/
+
+### Cursos gratuitos de programación
+* POO - Ciberaula <br>
+Tambien incluye estructura de datos.<br>
+http://www.ciberaula.com/articulo/tecnologia_orientada_objetos
