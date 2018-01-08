@@ -15,3 +15,7 @@ http://progra.usm.cl/apunte/ejercicios/
 * POO - Ciberaula <br>
 Tambien incluye estructura de datos.<br>
 http://www.ciberaula.com/articulo/tecnologia_orientada_objetos
+
+### Como usar Git
+* git - la guia sencilla
+https://github.com/Guirdo/hello-world
