@@ -4,5 +4,5 @@ En una clase de Probabilidad y estadística, estaba sacando mi cuaderno para ent
 ## Fun
 Abreviatura para fundamentos de programación.
 
-##TAP
+## TAP
 Acrónimo para Tópicos Avanzados de Programación.
