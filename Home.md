@@ -18,4 +18,4 @@ http://www.ciberaula.com/articulo/tecnologia_orientada_objetos
 
 ### Como usar Git
 * git - la guia sencilla
-https://github.com/Guirdo/hello-world
+http://rogerdudler.github.io/git-guide/index.es.html
