@@ -11,6 +11,10 @@ https://drive.google.com/open?id=0B8aX29okE03Wc3BDYTRZRkxKUGc
 _Simples, pero complejos_, vaya oxímoron, ¿dónde está mi premio nobel de literatura?<br>
 http://progra.usm.cl/apunte/ejercicios/
 
+### Learn X by doing Y
+* Un bot que te ofrece ejercicios según el lenguaje que quieras.<br>
+https://aquadzn.github.io/learn-x-by-doing-y/
+
 ### Cursos gratuitos de programación
 * POO - Ciberaula <br>
 Tambien incluye estructura de datos.<br>
